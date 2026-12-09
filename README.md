@@ -14,29 +14,33 @@
 
 ---
 
-## About
+## Hello, I'm Sneha 👋
 
-I'm **Kalluru Sneha**, a **Computer Science and Engineering student** interested in building useful software at the intersection of full-stack development, AI-powered applications, and product engineering.
+I'm **Kalluru Sneha**, a Computer Science and Engineering student interested in **software engineering, full-stack development, and applied AI**.
 
-I enjoy taking an idea from a rough concept to a working experience — designing interfaces, connecting APIs, modelling data, and improving the details that make a product easier to use.
+I build practical applications across the stack — from user interfaces and API integrations to data modelling, authentication, and deployment. I care about making projects understandable and maintainable, not just getting a demo to work.
 
-- Focus areas: full-stack web development, applied AI, and developer-friendly product experiences.
-- Current approach: learn by building, validate against real use cases, and iterate with care.
-- Open to: thoughtful collaborations, internships, and opportunities to build products that solve meaningful problems.
+**What I enjoy working on**
+- Full-stack products, REST APIs, and application architecture
+- AI-enabled workflows and practical integrations
+- Database design, authentication, and cloud deployment
+- Clear documentation, reliable user experiences, and iterative problem-solving
 
-## Selected projects
+I'm interested in software engineering internships and collaborative teams where I can learn from experienced engineers and contribute to products used by real people.
+
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 VibeTribe</h3>
-      <p>A student collaboration platform for discovering clubs and events, finding teammates, creating teams, managing join requests, and coordinating through team conversations.</p>
-      <p><a href="https://vibetribe-two.vercel.app/">Live website ↗</a> · <a href="https://github.com/vibetribe-community/Vibetribe">Frontend ↗</a> · <a href="https://github.com/vibetribe-community/vibetribe-backend">Backend ↗</a></p>
+      <p>A student collaboration platform to discover clubs and campus events, find teammates, create teams, manage join requests, and coordinate through team conversations.</p>
+      <p><a href="https://vibetribe-two.vercel.app/">Live product ↗</a><br/><a href="https://github.com/vibetribe-community/Vibetribe">Frontend ↗</a> · <a href="https://github.com/vibetribe-community/vibetribe-backend">Backend ↗</a></p>
       <sub>Next.js · React · TypeScript · FastAPI · SQLAlchemy · PostgreSQL · Supabase</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ QuantamGuard</h3>
-      <p>An AI-assisted exam-proctoring project combining a web interface with browser-side vision capabilities and a Django backend.</p>
+      <p>An AI-assisted exam-proctoring and learning project combining a web interface with browser-side vision capabilities and a Django backend.</p>
       <p><a href="https://github.com/snehakalluru/QuantamGuard">Explore repository ↗</a></p>
       <sub>React · TypeScript · Django · TensorFlow.js · MediaPipe · Gemini</sub>
     </td>
@@ -50,7 +54,7 @@ I enjoy taking an idea from a rough concept to a working experience — designin
     </td>
     <td width="50%" valign="top">
       <h3>🧠 RecallOS</h3>
-      <p>A mobile, on-device memory assistant prototype exploring contextual recall and private local-first experiences.</p>
+      <p>An Android prototype exploring contextual recall and a private, local-first memory assistant experience.</p>
       <p><a href="https://github.com/snehakalluru/RecallOS">Explore repository ↗</a></p>
       <sub>Kotlin · Jetpack Compose · Room · ML Kit</sub>
     </td>
@@ -71,20 +75,22 @@ I enjoy taking an idea from a rough concept to a working experience — designin
   </tr>
 </table>
 
-## VibeTribe — selected contribution
+## Engineering contributions
 
-I have contributed to the VibeTribe frontend repository under my GitHub account. The visible commit history attributes work to me on:
+### VibeTribe
 
-- Improving frontend handling for expired Google OAuth state.
-- Addressing cross-origin integration for the deployed Vercel frontend.
-- Making frontend error handling more user-friendly.
-- Documenting the deployed API URL for frontend configuration.
+I have contributed to the VibeTribe frontend repository. The repository history attributes the following work to my GitHub account:
 
-These are the contributions visible in the repository history; I don't claim backend ownership based on commits authored by another account.
+- Improved frontend handling for expired Google OAuth state.
+- Addressed cross-origin integration for the deployed Vercel frontend.
+- Improved user-facing error handling.
+- Documented the deployed API URL for frontend configuration.
 
-<a href="https://github.com/vibetribe-community/Vibetribe/commits/main/?author=snehakalluru">View my VibeTribe frontend commits ↗</a>
+These points reflect work visible in the repository history; I do not claim backend commits authored by other contributors.
 
-## Technologies
+**Project links:** [Live website](https://vibetribe-two.vercel.app/) · [Frontend](https://github.com/vibetribe-community/Vibetribe) · [Backend](https://github.com/vibetribe-community/vibetribe-backend) · [My frontend commits](https://github.com/vibetribe-community/Vibetribe/commits/main/?author=snehakalluru)
+
+## Technical toolkit
 
 <div align="center">
 
@@ -94,7 +100,7 @@ These are the contributions visible in the repository history; I don't claim bac
 **Frontend & backend**  
 <img src="https://skillicons.dev/icons?i=react,nextjs,django,fastapi,html,css,bootstrap" alt="React, Next.js, Django, FastAPI, HTML, CSS, Bootstrap" />
 
-**Data & tools**  
+**Data, cloud & developer tools**  
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,firebase,git,github,vscode,vercel" alt="PostgreSQL, SQLite, Supabase, Firebase, Git, GitHub, VS Code, Vercel" />
 
 </div>
@@ -108,14 +114,16 @@ These are the contributions visible in the repository history; I don't claim bac
   <img src="https://streak-stats.demolab.com?user=snehakalluru&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## Connect
+## Let's connect
 
 <div align="center">
+
+I'm open to **software engineering internships, collaborative projects, and technical conversations**.
 
 <a href="https://portfolio-lime-iota-20.vercel.app/">Portfolio</a> ·
 <a href="https://linkedin.com/in/snehakalluru">LinkedIn</a> ·
 <a href="mailto:snehakalluru91@gmail.com">Email</a>
 
-<sub>Thanks for visiting. I'm always glad to connect, learn, and build.</sub>
+<sub>Thanks for visiting — always learning, building, and improving.</sub>
 
 </div>
