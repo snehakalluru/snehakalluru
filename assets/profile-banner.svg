@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Kalluru Sneha — Developer</title>
+  <desc id="desc">A dark navy and violet gradient banner with abstract glowing rings and the words building thoughtful digital experiences.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10152b"/><stop offset=".55" stop-color="#22204b"/><stop offset="1" stop-color="#3b1f63"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="120" r="240" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" opacity=".55">
+    <circle cx="1000" cy="170" r="115" stroke-width="2"/>
+    <circle cx="1000" cy="170" r="150" stroke-width="1.5" stroke-dasharray="7 12"/>
+    <circle cx="1000" cy="170" r="82" stroke-width="1"/>
+  </g>
+  <g fill="#c4b5fd" opacity=".8"><circle cx="1080" cy="64" r="4"/><circle cx="900" cy="250" r="3"/><circle cx="1115" cy="238" r="5"/></g>
+  <text x="76" y="116" fill="#a5b4fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">HELLO, I'M</text>
+  <text x="72" y="190" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800">KALLURU SNEHA</text>
+  <rect x="76" y="220" width="86" height="4" rx="2" fill="url(#accent)"/>
+  <text x="76" y="266" fill="#dbeafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Building thoughtful digital experiences</text>
+  <text x="76" y="302" fill="#a5b4fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">SOFTWARE DEVELOPMENT  •  AI-POWERED PRODUCTS  •  WEB</text>
+</svg>
